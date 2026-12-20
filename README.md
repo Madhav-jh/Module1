@@ -16,6 +16,11 @@ print(a)
 
 ## Output
 <img width="252" height="126" alt="Screenshot 2026-12-20 211549" src="https://github.com/user-attachments/assets/e45233ca-cb5f-4e20-8df5-6d241d044ba3" />
+
+
+
+
+
 ## Result
 Successfully wrote a Python program to assign a boolean value to a variable and print it.
 
@@ -50,6 +55,8 @@ print("d:",d)
 ## Output
 <img width="216" height="173" alt="Screenshot 2026-12-20 211625" src="https://github.com/user-attachments/assets/413bc885-a308-41db-bbf2-6763856e5db2" />
 
+
+
 ## Result
 Successfully wrote a Python program that evaluates and prints the results of boolean and arithmetic expressions.
 
@@ -78,6 +85,10 @@ print(f"Rate of Interest : {d:.2f}")
 
 ## Output
 <img width="460" height="190" alt="Screenshot 2026-12-20 211632" src="https://github.com/user-attachments/assets/5ce014c0-a7d8-4e35-aa7f-c81315d68bf5" />
+
+
+
+
 ## Result
 Successfully wrote a Python program to find the rate of interest using principle, time and simple interest.
 
@@ -107,6 +118,10 @@ else:
 
 ## Output
 <img width="526" height="176" alt="Screenshot 2026-12-20 211641" src="https://github.com/user-attachments/assets/144b5d8b-4c2a-470b-b700-e17667ec2c32" />
+
+
+
+
 ## Result
 Successfully wrote a Python program to find the maximum of two integer numbers.
 
@@ -135,5 +150,8 @@ print(f"The Smallest  of the three a= {a} b= {b} c= {c} is {smallest}")
 
 ## Output
 <img width="696" height="213" alt="Screenshot 2026-12-20 211648" src="https://github.com/user-attachments/assets/1bdd4768-2c22-4817-b9aa-124e402c6475" />
+
+
+
 ## Result
 Successfully wrote a Python program to find the smallest among three integer numbers.
