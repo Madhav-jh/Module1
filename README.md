@@ -1,23 +1,3 @@
-# Module 1: Python Programming Lab
-
-A single, deployment-ready README containing the **aim, procedure (algorithm), Python program, sample output, and result** for all five Module 1 exercises.
-
-> **Note:** The five exercise pages in this repository provide aims and algorithms, but their program/output sections are empty. The executable code and sample outputs below are completed examples aligned with those descriptions. Outputs for input-based programs are illustrative.
-
-## Contents
-1. [Boolean Expression Evaluation](#1-boolean-expression-evaluation)
-2. [Character Literals](#2-character-literals)
-3. [Complex Number Creation](#3-complex-number-creation)
-4. [Read and Print a String](#4-read-and-print-a-string)
-5. [Even or Odd Checker](#5-even-or-odd-checker)
-
-## Requirements and execution
-- Python 3
-- Copy a program to a `.py` file and run `python filename.py` (or `python3 filename.py`, depending on your system).
-- No third-party packages are needed.
-
----
-
 ## 1. Boolean Expression Evaluation
 
 ### Aim
@@ -186,9 +166,3 @@ ODD
 The program correctly identified the given integer as even or odd.
 
 ---
-
-## Conclusion
-These five exercises demonstrate Python Boolean expressions, character/string literals, complex numbers, user input, and conditional statements.
-
-## Source exercises
-The exercises follow the five Markdown files in the [Module1 repository](https://github.com/Madhav-jh/Module1). This README provides filled-in implementation and sample output sections rather than claiming the original files already contained them.
